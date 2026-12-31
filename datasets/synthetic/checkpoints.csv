@@ -1,0 +1,2 @@
+checkpoint_id,tree_size,root_sha256,signed_utc,key_id,message_json,signature_b64u
+CP001,100,cbfea53e01253300efce17d9d7b132dbbaec4a64864d92f6ba7d4e0bb02a98b3,2026-11-01T00:01:00Z,K1,"{""n"":100,""root"":""cbfea53e01253300efce17d9d7b132dbbaec4a64864d92f6ba7d4e0bb02a98b3"",""ts"":""2026-11-01T00:01:00Z"",""v"":""QRG-LOG-1""}",Y44-KesOb-mVfAWPxArp35kVMlPlVvIZ-UiYKzaJ533_WMsIR0y3DPQoBSqzLRBovqpnRe2p5X6rddtSE2OYCg
